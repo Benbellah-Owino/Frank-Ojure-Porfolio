@@ -669,8 +669,44 @@ td {
 }
 /* endregion:   --- Contacts */
 
-/* region:      --- */
-/* endregion:   --- */
+/* region:      --- NavBar*/
+.nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav_logo{
+    background: linear-gradient(45deg, var(--secondary), var(--primary));
+    -webkit-background-clip: text;   /* Clips background to the text */
+  -webkit-text-fill-color: transparent; /* Makes the text transparent so gradient shows */
+}
+
+.nav_links{
+    width: 60%;
+    padding: .5rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav_links li{
+    list-style: none;
+}
+
+.nav_links li a{
+    text-decoration: none;
+}
+.nav_links li a:hover{
+    background-color: var(--color2);
+    color: var(--color1);
+    padding: 0.5rem;
+    transition: all ease-in-out 0.3s;
+}
+
+/* endregion:   --- NavBar*/
 
 /* region:      --- */
 /* endregion:   --- */
